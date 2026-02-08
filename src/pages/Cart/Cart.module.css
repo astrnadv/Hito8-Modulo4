@@ -1,0 +1,86 @@
+.cartContainer {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.cartTitle {
+  margin-bottom: 1.5rem;
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.cartImage {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cartName {
+  flex: 1;
+  text-transform: capitalize;
+}
+
+.cartPrice {
+  min-width: 90px;
+  text-align: right;
+  font-weight: 600;
+}
+
+.contador {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnRestar {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: 2px solid rgb(168, 12, 12);
+  color: rgb(168, 12, 12);
+  background: transparent;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btnSumar {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: 2px solid rgb(12, 168, 22);
+  color: rgb(12, 168, 22);
+  background: transparent;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.total {
+  margin-top: 1.5rem;
+  text-align: right;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.payButton {
+  margin-top: 1rem;
+  margin-left: auto;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #0d6efd;
+  color: white;
+  cursor: pointer;
+}
+
+.payButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
